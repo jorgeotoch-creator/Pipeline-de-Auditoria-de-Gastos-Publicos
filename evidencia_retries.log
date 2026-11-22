@@ -1,0 +1,4 @@
+2026-11-09 01:59:51,504 INFO Página 1 já existe, pulando (retomada)
+2026-11-09 01:59:51,512 INFO Página 2 já existe, pulando (retomada)
+2026-11-09 01:59:51,520 INFO Página 3 já existe, pulando (retomada)
+2026-11-09 01:59:51,535 INFO Concluído: {'endpoint': '/despesas/documentos', 'params': {'dataEmissao': '04/11/2026', 'fase': '1', 'gestao': '00001'}, 'pages': 3, 'records': 45, 'finished_at': '2026-11-09T01:59:51.526390+00:00'}

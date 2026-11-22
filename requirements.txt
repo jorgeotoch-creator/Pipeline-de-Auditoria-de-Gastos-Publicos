@@ -1,0 +1,3 @@
+# O Airflow já traz pandas, SQLAlchemy e psycopg2. Aqui entra só o que falta.
+pytest
+great-expectations>=1.0,<2

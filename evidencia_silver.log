@@ -1,0 +1,261 @@
+2026-11-15 20:43:39,759 INFO Skipping registering function get_context because it does not have a class
+2026-11-15 20:43:44,218 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,218 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,218 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,218 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,226 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,226 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,226 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,226 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,233 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,233 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,234 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,234 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,241 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,241 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,241 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,241 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,248 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,248 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,248 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,248 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,369 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,370 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,370 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,370 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,550 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,550 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,551 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,551 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,551 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,551 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,551 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,551 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,551 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,552 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,552 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,552 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,552 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,552 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,552 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,552 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,552 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,552 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,556 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,556 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,556 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,556 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,563 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,563 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,563 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,564 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,564 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,564 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,564 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,565 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,565 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,565 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,566 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,566 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,566 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,567 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,567 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,567 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,567 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,567 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,572 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,573 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,573 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,573 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,573 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,573 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,573 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,573 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,574 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,574 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,574 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,574 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,574 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,574 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,575 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,575 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,575 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,575 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,579 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,580 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,580 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,580 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,580 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,581 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,581 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,581 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,582 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,582 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,583 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,584 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,584 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,584 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,585 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,585 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,585 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,585 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,601 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,601 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,601 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,601 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,616 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,616 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,616 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,616 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,623 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,623 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,623 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,623 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,631 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,631 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,631 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,631 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,639 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,639 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,639 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,640 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,641 INFO Multiple declarations of metric table.column_types for engine PandasExecutionEngine.
+2026-11-15 20:43:44,642 INFO Multiple declarations of metric table.column_types for engine SparkDFExecutionEngine.
+2026-11-15 20:43:44,651 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,651 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,651 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,651 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,663 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,663 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,663 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,664 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,830 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,830 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,830 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,831 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,831 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,831 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,831 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,831 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,831 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,832 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,832 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,832 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,832 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,832 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,832 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,832 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,839 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,839 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,839 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,839 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,848 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,848 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,848 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,848 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,849 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,849 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,849 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,849 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,849 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,849 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,850 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,850 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,850 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,850 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,850 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,850 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,858 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,859 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,859 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,860 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,860 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,861 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,861 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,861 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,862 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,862 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,862 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,862 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,862 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,862 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,863 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,863 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,871 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,871 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,872 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,872 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,872 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,872 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,872 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,872 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,872 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,873 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,873 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,873 INFO Skipping registering function DataSourceManager._bind_asset_factory_method_if_not_present.<locals>._add_asset_factory because it is a closure
+2026-11-15 20:43:44,873 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,873 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,873 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,873 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,887 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,887 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,887 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,888 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,899 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,899 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,900 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,900 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,913 INFO Skipping registering function DataSourceManager._register_add_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,913 INFO Skipping registering function DataSourceManager._register_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,913 INFO Skipping registering function DataSourceManager._register_add_or_update_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,913 INFO Skipping registering function DataSourceManager._register_delete_datasource.<locals>.crud_method_info because it is a closure
+2026-11-15 20:43:44,957 INFO Created temporary directory '/tmp/tmpx_0dtft3' for ephemeral docs site
+2026-11-15 20:43:44,958 INFO Loading 'datasources' ->
+[]
+Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 3703.58it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 2852.30it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 3716.16it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 3180.72it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 2810.25it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 2436.07it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 1912.37it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 1853.12it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 1814.24it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 1760.09it/s]
+Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 4807.23it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 3604.90it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 4140.48it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 3421.13it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 3100.58it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 2647.92it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2385.67it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2300.93it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2251.98it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2180.70it/s]
+Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 4466.78it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 3356.79it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 4303.32it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 3580.79it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 2908.17it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 2650.43it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2194.68it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2119.41it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2076.52it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2016.73it/s]
+Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 582.91it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 549.21it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 791.28it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 763.29it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 907.61it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 882.78it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 1270.90it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 1243.22it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 1223.50it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 1195.04it/s]
+Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 4044.65it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 3164.32it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 3961.87it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 3448.32it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 3218.96it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 2931.03it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2630.48it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2519.29it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2425.50it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2337.31it/s]
+Calculating Metrics:   0%|          | 0/10 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/10 [00:00<?, ?it/s]Calculating Metrics:  20%|██        | 2/10 [00:00<00:00, 4405.78it/s]Calculating Metrics:  20%|██        | 2/10 [00:00<00:00, 3355.44it/s]Calculating Metrics:  30%|███       | 3/10 [00:00<00:00, 3472.11it/s]Calculating Metrics:  30%|███       | 3/10 [00:00<00:00, 2484.29it/s]Calculating Metrics:  50%|█████     | 5/10 [00:00<00:00, 1073.15it/s]Calculating Metrics:  50%|█████     | 5/10 [00:00<00:00, 1037.01it/s]Calculating Metrics: 100%|██████████| 10/10 [00:00<00:00, 1229.39it/s]Calculating Metrics: 100%|██████████| 10/10 [00:00<00:00, 1208.25it/s]Calculating Metrics: 100%|██████████| 10/10 [00:00<00:00, 1191.53it/s]Calculating Metrics: 100%|██████████| 10/10 [00:00<00:00, 1173.72it/s]
+Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 4554.08it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 3401.71it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 4211.15it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 3753.85it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 3406.54it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 3127.74it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2627.39it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2525.55it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2445.66it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2347.78it/s]
+Calculating Metrics:   0%|          | 0/10 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/10 [00:00<?, ?it/s]Calculating Metrics:  20%|██        | 2/10 [00:00<00:00, 4488.29it/s]Calculating Metrics:  20%|██        | 2/10 [00:00<00:00, 3453.52it/s]Calculating Metrics:  30%|███       | 3/10 [00:00<00:00, 4427.48it/s]Calculating Metrics:  30%|███       | 3/10 [00:00<00:00, 3817.63it/s]2026-11-15 20:43:45,312 WARNING /home/airflow/.local/lib/python3.12/site-packages/great_expectations/expectations/metrics/column_map_metrics/column_values_not_match_regex.py:41: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  return ~column.astype(str).str.contains(regex)
+
+Calculating Metrics:  50%|█████     | 5/10 [00:00<00:00, 1453.23it/s]Calculating Metrics:  50%|█████     | 5/10 [00:00<00:00, 1387.65it/s]Calculating Metrics: 100%|██████████| 10/10 [00:00<00:00, 1450.51it/s]Calculating Metrics: 100%|██████████| 10/10 [00:00<00:00, 1421.80it/s]Calculating Metrics: 100%|██████████| 10/10 [00:00<00:00, 1401.75it/s]Calculating Metrics: 100%|██████████| 10/10 [00:00<00:00, 1378.44it/s]
+2026-11-15 20:43:45,321 INFO == Great Expectations: diagnóstico do dado bruto tipado ==
+2026-11-15 20:43:45,321 INFO OK   expect_column_values_to_not_be_null           coluna=documento          violações=0/75
+2026-11-15 20:43:45,321 INFO OK   expect_column_values_to_not_be_null           coluna=fase               violações=0/75
+2026-11-15 20:43:45,321 INFO OK   expect_column_values_to_not_be_null           coluna=data               violações=0/75
+2026-11-15 20:43:45,321 INFO OK   expect_column_values_to_not_be_null           coluna=codigo_ug          violações=0/75
+2026-11-15 20:43:45,321 INFO OK   expect_column_values_to_not_be_null           coluna=valor              violações=0/75
+2026-11-15 20:43:45,321 INFO OK   expect_column_values_to_be_between            coluna=valor              violações=0/75
+2026-11-15 20:43:45,322 INFO OK   expect_column_values_to_not_be_null           coluna=codigo_favorecido  violações=0/75
+2026-11-15 20:43:45,322 INFO OK   expect_column_values_to_not_match_regex       coluna=codigo_favorecido  violações=0/75
+2026-11-15 20:43:45,328 INFO Aprovadas: 75 | Quarentena: 0 (0.0%)
+2026-11-15 20:43:45,329 INFO Created temporary directory '/tmp/tmp2d7or1gr' for ephemeral docs site
+2026-11-15 20:43:45,329 INFO Loading 'datasources' ->
+[]
+Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 5140.08it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 3651.98it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 4427.48it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 2904.64it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 2538.16it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 2328.55it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2723.35it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2613.48it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2546.25it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2460.00it/s]
+Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 5570.12it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 4116.10it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 5156.93it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 4381.24it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 2710.37it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 2123.97it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 1975.42it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 1904.12it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 1869.85it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 1822.52it/s]
+Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 5773.30it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 4245.25it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 4707.41it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 3638.78it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 2940.79it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 2449.23it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2419.56it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2327.42it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2273.64it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2202.60it/s]
+Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 5108.77it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 3721.65it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 3933.39it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 3375.24it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 3109.19it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 2768.52it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2922.35it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2786.91it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2711.69it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2571.02it/s]
+Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 5671.81it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 4167.22it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 4991.24it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 4218.21it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 2540.08it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 2331.46it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2308.84it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2210.58it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2162.15it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 2098.46it/s]
+Calculating Metrics:   0%|          | 0/10 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/10 [00:00<?, ?it/s]Calculating Metrics:  20%|██        | 2/10 [00:00<00:00, 5447.15it/s]Calculating Metrics:  20%|██        | 2/10 [00:00<00:00, 4013.69it/s]Calculating Metrics:  30%|███       | 3/10 [00:00<00:00, 4813.66it/s]Calculating Metrics:  30%|███       | 3/10 [00:00<00:00, 3870.47it/s]Calculating Metrics:  50%|█████     | 5/10 [00:00<00:00, 2408.86it/s]Calculating Metrics:  50%|█████     | 5/10 [00:00<00:00, 2257.67it/s]Calculating Metrics: 100%|██████████| 10/10 [00:00<00:00, 2264.38it/s]Calculating Metrics: 100%|██████████| 10/10 [00:00<00:00, 2181.92it/s]Calculating Metrics: 100%|██████████| 10/10 [00:00<00:00, 2144.00it/s]Calculating Metrics: 100%|██████████| 10/10 [00:00<00:00, 2092.65it/s]
+Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 5461.33it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 4017.53it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 4819.19it/s]Calculating Metrics:  38%|███▊      | 3/8 [00:00<00:00, 4221.04it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 3683.25it/s]Calculating Metrics:  50%|█████     | 4/8 [00:00<00:00, 3270.41it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 3486.54it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 3305.53it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 3204.51it/s]Calculating Metrics: 100%|██████████| 8/8 [00:00<00:00, 3068.25it/s]
+Calculating Metrics:   0%|          | 0/10 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/10 [00:00<?, ?it/s]Calculating Metrics:  20%|██        | 2/10 [00:00<00:00, 4707.41it/s]Calculating Metrics:  20%|██        | 2/10 [00:00<00:00, 3529.07it/s]Calculating Metrics:  30%|███       | 3/10 [00:00<00:00, 4450.98it/s]Calculating Metrics:  30%|███       | 3/10 [00:00<00:00, 3802.63it/s]2026-11-15 20:43:45,527 WARNING /home/airflow/.local/lib/python3.12/site-packages/great_expectations/expectations/metrics/column_map_metrics/column_values_not_match_regex.py:41: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  return ~column.astype(str).str.contains(regex)
+
+Calculating Metrics:  50%|█████     | 5/10 [00:00<00:00, 1642.25it/s]Calculating Metrics:  50%|█████     | 5/10 [00:00<00:00, 1560.96it/s]Calculating Metrics: 100%|██████████| 10/10 [00:00<00:00, 1902.01it/s]Calculating Metrics: 100%|██████████| 10/10 [00:00<00:00, 1856.13it/s]Calculating Metrics: 100%|██████████| 10/10 [00:00<00:00, 1821.95it/s]Calculating Metrics: 100%|██████████| 10/10 [00:00<00:00, 1782.91it/s]
+2026-11-15 20:43:45,534 INFO == Great Expectations: portão antes da Silver/Gold ==
+2026-11-15 20:43:45,534 INFO OK   expect_column_values_to_not_be_null           coluna=documento          violações=0/75
+2026-11-15 20:43:45,534 INFO OK   expect_column_values_to_not_be_null           coluna=fase               violações=0/75
+2026-11-15 20:43:45,534 INFO OK   expect_column_values_to_not_be_null           coluna=data               violações=0/75
+2026-11-15 20:43:45,534 INFO OK   expect_column_values_to_not_be_null           coluna=codigo_ug          violações=0/75
+2026-11-15 20:43:45,534 INFO OK   expect_column_values_to_not_be_null           coluna=valor              violações=0/75
+2026-11-15 20:43:45,534 INFO OK   expect_column_values_to_be_between            coluna=valor              violações=0/75
+2026-11-15 20:43:45,534 INFO OK   expect_column_values_to_not_be_null           coluna=codigo_favorecido  violações=0/75
+2026-11-15 20:43:45,534 INFO OK   expect_column_values_to_not_match_regex       coluna=codigo_favorecido  violações=0/75
+2026-11-15 20:43:46,392 INFO silver.despesas_documentos: 75 linhas gravadas (lote 2026-11-04)
+2026-11-15 20:43:46,573 INFO silver.despesas_quarentena: 0 linhas gravadas (lote 2026-11-04)
+2026-11-15 20:43:46,573 INFO Concluído: {'lote': '2026-11-04', 'total': 75, 'aprovadas': 75, 'quarentena': 0}

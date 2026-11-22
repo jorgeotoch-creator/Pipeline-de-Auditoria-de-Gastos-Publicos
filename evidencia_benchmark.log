@@ -1,0 +1,36 @@
+Timing is on.
+                                orgao_superior                                |   total    
+------------------------------------------------------------------------------+------------
+ Ministério da Saúde                                                          | 2234152.72
+ Ministério da Gestão e da Inovação em Serviços Públicos                      | 1499140.87
+ Ministério da Defesa                                                         |  747061.20
+ Ministério da Agricultura e Pecuária                                         |  292557.49
+ Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome |  100000.00
+ Ministério da Fazenda                                                        |   59643.62
+ Ministério das Relações Exteriores                                           |   38936.54
+ Ministério da Justiça e Segurança Pública                                    |    3898.95
+ Ministério do Esporte                                                        |       0.00
+ Presidência da República                                                     |       0.00
+(10 rows)
+
+Time: 10.384 ms
+                  nome_favorecido                  | uf_favorecido |   total    
+---------------------------------------------------+---------------+------------
+ DIRETORIA EXECUTIVA DO FUNDO NAC. DE SAUDE        | DF            | 2223764.72
+ SOLLO SERVICOS LTDA                               | DF            | 1094911.46
+ EDP ESPIRITO SANTO DISTRIBUICAO DE ENERGIA S.A.   | ES            |  404229.41
+ ETICA TURISMO VIAGENS RECEPTIVOS LTDA             | AP            |  292557.49
+ FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL DE BANDEIRA | MG            |  100000.00
+ GILBERESON GEORGE GOMES                           | PB            |   73070.84
+ SABINO DE JESUS MOTA                              | SE            |   70987.47
+ JOSE MARCILIO BERTO RIBEIRO                       | PB            |   67070.84
+ AVI SERVICOS DE SEGURANCA LTDA                    | SP            |   59523.62
+ ALAN DA COSTA CAVALCANTE                          | PI            |   54785.49
+(10 rows)
+
+Time: 2.079 ms
+ motivo | linhas 
+--------+--------
+(0 rows)
+
+Time: 2.315 ms

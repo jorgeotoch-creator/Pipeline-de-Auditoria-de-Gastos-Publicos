@@ -1,0 +1,5 @@
+2026-11-15 20:48:58,032 INFO gold.dim_tempo          1 linhas
+2026-11-15 20:48:58,033 INFO gold.dim_favorecido     70 linhas
+2026-11-15 20:48:58,034 INFO gold.dim_orgao          55 linhas
+2026-11-15 20:48:58,035 INFO gold.dim_classificacao  42 linhas
+2026-11-15 20:48:58,037 INFO gold.fato_despesa       75 linhas

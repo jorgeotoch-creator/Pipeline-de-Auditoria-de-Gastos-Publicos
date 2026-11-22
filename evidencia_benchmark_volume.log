@@ -1,0 +1,22 @@
+2026-11-22 20:01:57,007 INFO 1/4 Gerando 200000 despesas sintéticas (JSON + COPY para o PostgreSQL)...
+2026-11-22 20:02:11,552 INFO 2/4 Construindo o Star Schema (mesma carga da Gold)...
+2026-11-22 20:03:01,432 INFO 3/4 Consultas em SQL (Star Schema)...
+2026-11-22 20:03:02,171 INFO 4/4 Mesmas consultas lendo o JSON direto (pandas)...
+
+# Benchmark em volume: Star Schema x JSON direto
+
+- Registros sintéticos: 200.000 (200.000 na tabela fato)
+- JSON: 10 arquivos, 142 MB
+- Tempo para construir o Star Schema (feito uma vez): 53.7 s
+- Tempo para ler e preparar o JSON (refeito a cada análise): 6.1 s
+- Cada consulta foi repetida 5x; os valores são medianas.
+
+| Consulta | Star Schema (SQL) | JSON direto (ler + consultar) | pandas já na memória | Star x JSON direto |
+|---|---|---|---|---|
+| Gasto por UF do favorecido | 40.9 ms | 6.10 s | 27.6 ms | 149x mais rápido |
+| Gasto por órgão superior e mês | 50.1 ms | 6.13 s | 57.2 ms | 122x mais rápido |
+| 10 maiores favorecidos | 51.9 ms | 6.19 s | 120.5 ms | 119x mais rápido |
+
+Meta do RNF02 (consulta em menos de 3 s): **ATINGIDA** (pior mediana em SQL: 51.9 ms).
+
+Observação: a coluna 'pandas já na memória' mostra o custo só da consulta, depois de o JSON estar carregado. O ganho do Star Schema vem de não precisar reler e reconverter o JSON a cada análise, de persistir os dados tipados e de escalar além da memória da máquina.

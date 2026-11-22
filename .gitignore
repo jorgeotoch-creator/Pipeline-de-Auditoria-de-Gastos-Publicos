@@ -1,0 +1,7 @@
+.env
+data/bronze/*
+!data/bronze/.gitkeep
+logs/*
+!logs/.gitkeep
+__pycache__/
+.pytest_cache/

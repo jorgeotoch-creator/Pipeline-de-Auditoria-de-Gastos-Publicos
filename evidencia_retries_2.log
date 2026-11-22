@@ -1,0 +1,8 @@
+2026-11-09 02:01:34,587 WARNING Tentativa 1/6 falhou (falha simulada (SIMULATE_FAILURE_RATE)). Nova tentativa em 1.8s
+2026-11-09 02:01:36,443 WARNING Tentativa 2/6 falhou (falha simulada (SIMULATE_FAILURE_RATE)). Nova tentativa em 3.9s
+2026-11-09 02:01:40,363 WARNING Tentativa 3/6 falhou (falha simulada (SIMULATE_FAILURE_RATE)). Nova tentativa em 7.9s
+2026-11-09 02:01:46,283 WARNING Tentativa 4/6 falhou (falha simulada (SIMULATE_FAILURE_RATE)). Nova tentativa em 12.6s
+2026-11-09 02:01:59,660 INFO Página 1 salva (15 registros)
+2026-11-09 02:02:00,364 INFO Página 2 salva (15 registros)
+2026-11-09 02:02:00,985 INFO Página 3 salva (15 registros)
+2026-11-09 02:02:01,224 INFO Concluído: {'endpoint': '/despesas/documentos', 'params': {'dataEmissao': '04/11/2026', 'fase': '1', 'gestao': '00001'}, 'pages': 3, 'records': 45, 'finished_at': '2026-11-09T02:02:01.193536+00:00'}
